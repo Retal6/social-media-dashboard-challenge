@@ -1,0 +1,12 @@
+# Sass cache
+.sass-cache/
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Node modules (if you install Sass with npm)
+node_modules/

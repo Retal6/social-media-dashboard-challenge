@@ -1,0 +1,99 @@
+@use "./variables";
+
+.switch {
+    flex-shrink: 0;
+
+    color: variables.$secondary-text-color;
+    font-family: variables.$font-family;
+    font-weight: variables.$font-weight-bold;
+    font-size: variables.$font-size;
+
+    height: 25px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+
+    white-space: nowrap;
+
+    & input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+}
+.slider {
+    display: block;
+    width: 50px;
+    height: 25px;
+
+    background: linear-gradient(
+        to right,
+        hsl(210, 79%, 56%),
+        hsl(146, 68%, 55%)
+    );
+
+    border-radius: 25px;
+    cursor: pointer;
+
+    &::before {
+        content: "";
+        display: block;
+        width: 21px;
+        height: 21px;
+        background-color: white;
+        border-radius: 50%;
+        position: relative;
+        top: 2px;
+        left: 1px;
+        transition: 0.3s;
+    }
+}
+input:checked + .slider {
+    background: hsl(230, 22%, 74%);
+}
+input:checked + .slider::before {
+    transform: translateX(25px);
+}
+
+// dark mode
+body {
+    background-color: white;
+}
+
+body.dark {
+    background-color: variables.$bg-dark-mode;
+    color: white;
+
+    & .card-bottom{
+        background-color:variables.$card-dark-color;
+        
+        &:hover{
+            background-color: variables.$hover-color-dark;
+        }
+    }
+
+    .top-container-title {
+    color: white;
+    }
+    .top-container-p{
+    color: variables.$primary-dark-color;
+}
+    .social-card{
+    background-color:variables.$card-dark-color;
+    &:hover{
+            background-color: variables.$hover-color-dark;
+        }
+    & .card-follow, .card-span{
+        color: variables.$primary-dark-color;
+    }
+    
+}
+}

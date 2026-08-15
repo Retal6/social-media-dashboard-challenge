@@ -1,0 +1,101 @@
+@use "./variables";
+
+.main-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+.cards-section{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.4rem;
+}
+
+.social-card{
+    width: 100%;
+    text-align: center;
+    padding: 2rem;
+    background-color: variables.$card-bg;
+    box-sizing: border-box;
+    margin: 0;
+    border-radius: 10px;
+    transition: background-color, 0.1s ease;
+    &:hover
+    {
+        background-color: variables.$hover-color-light;
+        transition: background-color, 0.1s ease;
+    }
+}
+// BORDER COLOR
+.social-card-fa{
+    border-top: 5px variables.$facebook-color solid;
+}
+.social-card-twi{
+    border-top: 5px variables.$twitter-color solid;
+}
+.social-card-insta {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    &::before
+{
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 5px;
+        background: variables.$instagram-color;
+    }
+}
+.social-card-you
+{
+    border-top: 5px variables.$youtube-color solid;
+}
+
+// CARD SPAN
+.card-span
+{
+    color: variables.$secondary-text-color;
+    font-weight: variables.$font-weight-bold;
+}
+.card-span-fa i{
+    color:variables.$facebook-color;
+}
+.card-span-twi i{
+    color:variables.$twitter-color;
+}
+.card-span-insta i {
+    background: variables.$instagram-color;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+.card-span-you i {
+    color: variables.$youtube-color;
+}
+.card-number{
+    font-size: 4.125rem;
+    font-weight: variables.$font-weight-bold;
+    margin: 0;
+    padding: 0;
+}
+.card-follow{
+    margin: 0;
+    text-transform: variables.$text-transform;
+    letter-spacing: 10px;
+    font-size: variables.$font-size;
+    color: variables.$primary-text-color;
+    font-weight: variables.$font-weight-normal;
+}
+.red-color-text{
+    color: variables.$red-color-text;
+    text-transform: capitalize;
+    font-weight: variables.$font-weight-bold;
+}
+.green-color-text{
+    color: variables.$green-color-text;
+    text-transform: capitalize;
+    font-weight: variables.$font-weight-bold;
+}

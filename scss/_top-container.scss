@@ -1,0 +1,32 @@
+@use "./mixins";
+@use "./variables";
+
+.container
+{
+    @include mixins.center;
+    width: 100%;
+}
+
+.top-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+
+    &-text {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &-title {
+        color: variables.$primary-text-color ;
+        margin-bottom: 0;
+    }
+    &-p{
+        margin-top: 0;
+        color: variables.$secondary-text-color ;
+        font-weight: variables.$font-weight-bold;
+        font-size: variables.$font-size;
+    }
+}

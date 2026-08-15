@@ -1,0 +1,90 @@
+@use "./variables";
+@use "./mixins";
+
+.bottom-container {
+    width: 80%;
+    margin-top: 2rem;
+    @include mixins.center;
+    text-transform: capitalize;
+    margin-bottom: 3rem;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.3rem;
+    width: 100%;
+}
+.bottom-container-title{
+    width: 100%;
+    text-align: left;
+    margin-left: 1.5rem;
+    color: variables.$primary-text-color;
+}
+.card-bottom{
+    background-color: variables.$card-bg;
+    padding: 1rem 1.5rem;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: variables.$font-family;
+    transition: background-color, 0.1s ease;
+
+    &:hover{
+        background-color: variables.$hover-color-light;
+        transition: background-color, 0.1s ease;
+    }
+
+    .status{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        color: variables.$secondary-text-color;
+        font-weight: variables.$font-weight-bold;
+        font-size: variables.$font-size;
+        & i{
+            font-size: 1.3rem;
+        }
+    }
+
+
+    .number {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 2.3rem;
+        margin: 0;
+        & span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 1rem;
+            }  
+    }   
+}
+
+
+// SOCIAL ICON COLORS
+.facebook-color{
+    color: variables.$facebook-color;
+}
+.instagram-color{
+    background: variables.$instagram-color;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+.twitter-color{
+    color: variables.$twitter-color;
+}
+.youtube-color{
+    color:  variables.$youtube-color;
+}
+
+// SPAN + ICON ARROW COLOR
+.red-color-text-card{
+    color: variables.$red-color-text;
+    font-size: variables.$font-size;
+}
+.green-color-text-card{
+    color: variables.$green-color-text;
+    font-size: variables.$font-size;
+}

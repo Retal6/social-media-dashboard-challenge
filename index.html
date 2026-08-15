@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Dashboard</title>
+    <link rel="stylesheet" href="dist/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <section class="top-container">
+            <div class="top-container-text">
+            <h1 class="top-container-title">Social Media Dashboard</h1>
+            <p class="top-container-p">Total followers: 23,004</p>
+            </div>
+
+            <label class="switch">
+                <span aria-hidden="true">Dark Mode</span>
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+
+        </section>
+
+        <section class="main-container">
+            <div class="cards-section">
+                <div class="social-card social-card-fa">
+                    <span class="card-span card-span-fa"><i class="fab fa-facebook-square" aria-hidden="true"></i>@nathanf</span>
+                    <p class="card-number">1987</p>
+                    <p class="card-follow">followers</p>
+                    <p class="card-p green-color-text"><i class="fas fa-caret-up" aria-hidden="true"></i> 12 today</p>
+                </div>
+
+                <div class="social-card social-card-twi">
+                    <span class="card-span card-span-twi"><i class="fab fa-twitter" aria-hidden="true"></i>@nathanf</span>
+                    <p class="card-number">1044</p>
+                    <p class="card-follow">followers</p>
+                    <p class="card-p green-color-text"><i class="fas fa-caret-up" aria-hidden="true"></i> 99 today</p>
+                </div>
+
+                <div class="social-card social-card-insta">
+                    <span class="card-span card-span-insta"><i class="fab fa-instagram" aria-hidden="true"></i>@nathanf</span>
+                    <p class="card-number">11k</p>
+                    <p class="card-follow">followers</p>
+                    <p class="card-p green-color-text"><i class="fas fa-caret-up" aria-hidden="true" ></i> 1099 today</p>
+                </div>
+
+                <div class="social-card social-card-you">
+                    <span class="card-span card-span-you"><i class="fab fa-youtube" aria-hidden="true"></i>@nathanf</span>
+                    <p class="card-number">8239</p>
+                    <p class="card-follow">subscribers</p>
+                    <p class="card-p red-color-text"><i class="fas fa-caret-down" aria-hidden="true"></i> 144 today</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bottom-container">
+            <h2 class="bottom-container-title">
+                overview - today
+            </h2>
+
+            <div class="cards">
+                <div class="card-fa-first card-bottom">
+                    <p class="status">page views <i class="fab fa-facebook-square facebook-color" aria-hidden="true"></i></p>
+                    <p class="number">87 <span class="green-color-text-card"><i class="fas fa-caret-up green-color-text-card" aria-hidden="true"></i> 3%</span></p>
+                </div>
+                <div class="card-fa-second card-bottom">
+                    <p class="status">Likes <i class="fab fa-facebook-square facebook-color" aria-hidden="true"></i></p>
+                    <p class="number">52 <span class="red-color-text-card"><i class="fas fa-caret-down red-color-text-card" aria-hidden="true"></i>2%</span></p>
+                </div>
+
+                <div class="card-insta-first card-bottom">
+                    <p class="status">Likes <i class="fab fa-instagram instagram-color" aria-hidden="true"></i></p>
+                    <p class="number">5462 <span class="green-color-text-card"><i class="fas fa-caret-up green-color-text-card" aria-hidden="true"></i>2576%</span></p>
+                </div>
+                <div class="card-insta-second card-bottom">
+                    <p class="status">page views <i class="fab fa-instagram instagram-color" aria-hidden="true"></i></p>
+                    <p class="number">52k <span class="green-color-text-card"><i class="fas fa-caret-up green-color-text-card" aria-hidden="true"></i>1375%</span> </p>
+                </div>
+
+                <div class="card-twi-first card-bottom">
+                    <p class="status">Retweets <i class="fab fa-twitter twitter-color" aria-hidden="true"></i></p>
+                    <p class="number">117<span class="green-color-text-card"> <i class="fas fa-caret-up green-color-text-card" aria-hidden="true"></i>303%</span></p>
+                </div>
+                <div class="card-insta-second card-bottom">
+                    <p class="status">Likes<i class="fab fa-twitter twitter-color" aria-hidden="true"></i></p>
+                    <p class="number">507<span class="green-color-text-card" ><i class="fas fa-caret-up green-color-text-card" aria-hidden="true"></i>553%</i></span></p>
+                </div>
+
+                <div class="card-you-first card-bottom">
+                    <p class="status">Likes <i class="fab fa-youtube youtube-color" aria-hidden="true"></i></p>
+                    <p class="number">107 <span class="red-color-text-card"><i class="fas fa-caret-down red-color-text-card" aria-hidden="true"></i>19%</span></p>
+                </div>
+                <di class="card-you-second card-bottom">
+                    <p class="status">total views <i class="fab fa-youtube youtube-color" aria-hidden="true"></i></p>
+                    <p class="number">1407<span class="red-color-text-card"> <i class="fas fa-caret-down red-color-text-card" aria-hidden="true"></i>12%</span></p>
+                </di>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
